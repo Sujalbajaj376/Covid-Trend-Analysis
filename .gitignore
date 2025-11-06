@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+logs/
+*.log
+
+# Data and outputs (keep small sample data if needed)
+/data/
+/output/
+*.parquet
+*.feather
+*.h5
+*.sqlite
+
+# Coverage
+htmlcov/
+.coverage*
+.pytest_cache/
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Dash/Plotly temporary
+*.map
+
